@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+}
+
+header {
+    background: rgba(255, 255, 255, 0.8);
+    color: black;
+    padding: 10px;
+}
+
+.logo {
+    width: 80px;
+}
+
+.main-btn, .dept-btn {
+    display: block;
+    margin: 15px auto;
+    padding: 12px 25px;
+    background: white;
+    color: black;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    max-width: 250px;
+}
+
+.book-item {
+    background: rgba(255, 255, 255, 0.9);
+    color: black;
+    margin: 8px auto;
+    padding: 10px;
+    border-radius: 6px;
+    max-width: 300px;
+}
+
+footer {
+    background: white;
+    color: black;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.credits {
+    font-size: 12px;
+    color: #444;
+}

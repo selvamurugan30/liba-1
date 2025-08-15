@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Department Books</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="images/pgp-logo.webp" alt="PGP Logo" class="logo">
+    <h1 id="dept-name"></h1>
+</header>
+
+<main id="books-container"></main>
+
+<footer>
+    <p>© 2025 PGP College of Arts and Science. All Rights Reserved.</p>
+</footer>
+
+<script>
+const urlParams = new URLSearchParams(window.location.search);
+const dept = urlParams.get('dept');
+document.getElementById('dept-name').textContent = dept;
+
+fetch('books.json')
+    .then(res => res.json())
+    .then(data => {
+        const container = document.getElementById('books-container');
+        if (data[dept]) {
+            data[dept].forEach(book => {
+                const div = document.createElement('div');
+                div.className = "book-item";
+                div.textContent = book;
+                container.appendChild(div);
+            });
+        } else {
+            container.textContent = "No books found for this department.";
+        }
+    });
+</script>
+
+</body>
+</html>

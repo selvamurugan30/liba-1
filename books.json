@@ -1,0 +1,16 @@
+{
+    "COMPUTER SCIENCE & APPLICATION": ["Python Programming", "Data Structures", "Database Systems"],
+    "TAMIL": ["Tamil Literature Vol 1", "Modern Tamil Poetry"],
+    "GENERAL": ["General Knowledge 2025", "Reasoning Skills"],
+    "MICROBIOLOGY": ["Microbiology Basics", "Advanced Microbiology"],
+    "BIO CHEMISTRY": ["Biochemistry Essentials", "Metabolism Studies"],
+    "COMMERCE": ["Principles of Commerce", "Accounting 101"],
+    "MATHEMATICS": ["Algebra", "Calculus", "Statistics"],
+    "HINDI": ["Hindi Literature", "Grammar Essentials"],
+    "HOTEL MANAGEMENT": ["Hospitality Basics", "Food Service"],
+    "FOOD PROCESSING": ["Food Preservation", "Food Safety"],
+    "CHEMISTRY": ["Organic Chemistry", "Inorganic Chemistry"],
+    "ENGLISH": ["Shakespeare's Plays", "Modern English Grammar"],
+    "MBA": ["Business Strategy", "Marketing Principles"],
+    "BIO TECHNOLOGY": ["Genetic Engineering", "Biotech Research"]
+}

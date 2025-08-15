@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Select Department</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="images/pgp-logo.webp" alt="PGP Logo" class="logo">
+    <h1>PGP College of Arts & Science</h1>
+    <p>All Departments</p>
+</header>
+
+<main id="dept-container"></main>
+
+<footer>
+    <p>© 2025 PGP College of Arts and Science. All Rights Reserved.</p>
+</footer>
+
+<script>
+fetch('departments.json')
+    .then(res => res.json())
+    .then(data => {
+        const container = document.getElementById('dept-container');
+        data.departments.forEach(dept => {
+            const btn = document.createElement('a');
+            btn.href = `books.html?dept=${encodeURIComponent(dept)}`;
+            btn.className = "dept-btn";
+            btn.textContent = dept;
+            container.appendChild(btn);
+        });
+    });
+</script>
+
+</body>
+</html>
